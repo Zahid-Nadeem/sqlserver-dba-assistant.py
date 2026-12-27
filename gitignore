@@ -1,0 +1,18 @@
+# Secrets and local settings
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated health-check reports and logs
+reports/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
