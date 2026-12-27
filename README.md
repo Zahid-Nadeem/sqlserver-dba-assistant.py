@@ -35,6 +35,10 @@ Example questions:
 - "Is anything blocking right now?"
 - "Which indexes need a rebuild?"
 
+## Screenshots
+
+Example output from the agent and desktop app is in the [`Screenshots_DummyData`](Screenshots_DummyData) folder. All screenshots were taken against a test database with **dummy data**; no real company, customer or server information is shown.
+
 ## How it works
 
 1. You ask a question (command line or desktop app), or the scheduler starts a health check.
@@ -136,6 +140,7 @@ Reports are saved as `reports/health_YYYY-MM-DD_HHMM.md`. Scheduler errors go to
 ├── requirements.txt         # Python dependencies
 ├── .env.example             # Template for your local settings
 ├── .gitignore               # Keeps .env, .venv and reports out of Git
+├── Screenshots_DummyData/   # Example output (dummy data only)
 └── README.md
 ```
 
